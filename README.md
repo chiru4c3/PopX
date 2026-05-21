@@ -75,8 +75,8 @@ popx/
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/your-username/popx.git
-cd popx
+git clone https://github.com/chiru4c3/PopX.git
+cd PopX
 ```
 
 ### 2. Install dependencies
