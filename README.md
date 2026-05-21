@@ -4,7 +4,7 @@ A responsive React.js application built for the Educase India assignment, implem
 
 ## 🚀 Live Demo
 
-Link: https://your-deployed-link.vercel.app
+Link: https://pop-x-75zl.vercel.app/
 
 ## 📌 Features
 
